@@ -31,19 +31,18 @@
 	"scripts": {
 		"format": "prettier --write .",
 		"format:check": "prettier --check .",
-		"lint": "tsc -p tsconfig.json --noEmit && eslint src",
+		"lint": "tsc -p tsconfig.json --noEmit && oxlint src",
 		"build": "tsc -p tsconfig.json",
 		"prepublishOnly": "npm run build"
 	},
 	"devDependencies": {
-		"@eslint/js": "^10.0.1",
 		"@types/node": "^26.6.5",
 		"@types/tar": "^6.1.13",
-		"eslint": "^10.1.0",
-		"globals": "^17",
+		"oxlint": "^1.100.0",
+		"oxlint-tsgolint": "^7.1.2000",
 		"prettier": "^3.4.1",
-		"typescript": "^6.0.2",
-		"typescript-eslint": "^8.58.0"
+		"typescript": "^7.1.2",
+		"utilium": "^3.17.0"
 	},
 	"dependencies": {
 		"adm-zip": "^0.6.0",
